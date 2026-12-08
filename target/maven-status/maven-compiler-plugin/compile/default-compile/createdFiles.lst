@@ -1,0 +1,14 @@
+com\marketplace\model\NewBook.class
+com\marketplace\model\Product.class
+com\marketplace\model\BankTransfer.class
+com\marketplace\model\EWallet.class
+com\marketplace\model\Payment.class
+com\marketplace\model\UsedBook.class
+com\marketplace\strategy\DiscountStrategy.class
+com\marketplace\exception\OutOfStockException.class
+com\marketplace\model\Order.class
+com\marketplace\capability\Cancellable.class
+com\marketplace\exception\PaymentFailedException.class
+com\marketplace\model\User.class
+com\marketplace\model\OrderItem.class
+com\marketplace\strategy\PercentDiscount.class
